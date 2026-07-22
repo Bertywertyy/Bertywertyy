@@ -1,4 +1,4 @@
-🏛️ Freshman in Electrical Engineering at National Taiwan University
+🏛️ Sophomore in Electrical Engineering at National Taiwan University
 
 👨🏻‍💻 Interests: Anything related to machine learning and AI!
 
